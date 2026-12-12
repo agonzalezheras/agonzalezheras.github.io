@@ -1,0 +1,14 @@
+---
+title: "Lifestyle and visual health"
+description: "Current research of Alejandro González Heras, sociologist: how changes in lifestyle relate to changes in eyesight among people who practise natural vision, from the sociology of health."
+---
+
+My current research, carried out together with Ainhoa de Federico, director of the International Center for Vision Coaching (CICOVIS), is on lifestyle and visual health. It asks how changes in the way people live relate to changes in their eyesight.
+
+The work is longitudinal and follows people who practise natural vision, a set of everyday practices through which people seek to improve their eyesight by changing their visual habits and lifestyle. Its approach combines clinical sociology, which joins research with intervention, and participatory action research: the results are returned to the participants and to the community of practitioners.
+
+It belongs to the sociology of health and builds on three frameworks: the social determinants of health, in which lifestyle is one of the intermediary determinants; Aaron Antonovsky's salutogenesis, which asks what creates health rather than what causes disease; and William Cockerham's health lifestyle theory, which reads lifestyle as the meeting of life choices and life chances. It also draws on the sociology of the body and the sociology of the senses.
+
+Finally, it engages with the concept of *undone science*: research that could be carried out but remains unfunded or ignored. How living conditions and habits damage eyesight is well documented: near work, years of schooling and little time outdoors are established risk factors for myopia. Whether changing them can improve eyesight that has already deteriorated, in adults, has hardly been studied. This asymmetry reflects a wider tendency to study what causes disease rather than what creates health.
+
+Results have been shared at conferences since 2025; see [Presentations](presentations.qmd).

@@ -1,0 +1,38 @@
+/*-- scss:defaults --*/
+$link-color: #1f5f6b;
+$navbar-bg: #ffffff;
+$navbar-fg: #222222;
+$navbar-hl: #1f5f6b;
+$font-size-root: 17px;
+$headings-font-family: "Montserrat", "Source Sans Pro", sans-serif;
+
+/*-- scss:rules --*/
+.navbar { border-bottom: 1px solid #e5e5e5; }
+main.content { max-width: 760px; }
+h1.title { font-weight: 600; }
+h2 { margin-top: 2rem; border-bottom: none; font-size: 1.35rem; }
+.publication { margin-bottom: 1.6rem; }
+.publication p { margin-bottom: .3rem; }
+
+/* Marca amarilla de lo que falta por completar. Desaparece al quitar la marca del texto. */
+.pending { background: #fff3b0; padding: 0 .3em; border-radius: 3px; font-size: .92em; }
+
+/* Portada: sin la descripción repetida (solo es para Google) y subtítulo centrado */
+#title-block-header .description { display: none; }
+.quarto-about-jolla #title-block-header { text-align: center; }
+.quarto-about-jolla .subtitle { color: #555; }
+.quarto-about-jolla main ul { text-align: left; display: inline-block; }
+
+/* Iconos de perfiles al pie */
+.perfiles a { font-size: 1.5rem; margin-left: .7rem; color: #555; text-decoration: none; }
+.perfiles a:hover { color: #1f5f6b; }
+
+/* Línea horizontal visible (separa el contacto del currículum) */
+main hr { border: 0; border-top: 1px solid #999; opacity: 1; margin: 1.5rem 0; }
+
+/* Años dentro de un apartado */
+h3 { font-size: 1.1rem; margin-top: 1.4rem; }
+
+/* Montserrat en títulos, nombre del menú y subtítulo de la portada */
+.navbar-brand, .navbar-title, .quarto-title .title, .about-entity .title, .about-entity .subtitle, p.subtitle { font-family: "Montserrat", "Source Sans Pro", sans-serif; }
+.navbar-brand, .navbar-title { font-weight: 500; }

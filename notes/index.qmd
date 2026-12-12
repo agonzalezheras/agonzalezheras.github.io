@@ -1,0 +1,8 @@
+---
+title: "Notes"
+description: "Short notes on lifestyle and visual health."
+listing:
+  contents: "*.qmd"
+  sort: "date desc"
+  type: default
+---

@@ -1,0 +1,41 @@
+---
+title: "Curriculum Vitae & Contact"
+description: "Contact details and curriculum vitae of Alejandro González Heras, sociologist: education, research and professional experience, research stays and projects."
+---
+
+**Email** for lifestyle and visual health research: [alejandro.gonzalez@cicovis.org](mailto:alejandro.gonzalez@cicovis.org)\
+**Email** for everything else: [agonzalezheras.soc@gmail.com](mailto:agonzalezheras.soc@gmail.com)
+
+---
+
+## Education
+
+- **PhD in Sociology** (*cum laude*, International Mention), Universitat Autònoma de Barcelona, 2024.\
+  Thesis: [*La movilización del capital social en trayectorias laborales inestables*](https://ddd.uab.cat/record/304550) [The mobilisation of social capital in unstable employment trajectories]. Supervisor: Joan Miquel Verd Pericàs. Centre d'Estudis Sociològics sobre la Vida Quotidiana i el Treball (QUIT).
+- **Master's Degree in Research Methodology in Social Sciences: Innovations and Applications**, Universidad Complutense de Madrid, 2017.
+- **Bachelor's Degree in Sociology**, Universidad Rey Juan Carlos, 2014.
+
+## Experience
+
+- **Researcher**, International Center for Vision Coaching (CICOVIS), International University for Human Development & Leadership (UIDHL), November 2024 – present.
+- **Predoctoral researcher (FI fellowship)**, Universitat Autònoma de Barcelona, QUIT, May 2020 – September 2024.
+- **International project manager**, Kantar Insights, Madrid, June 2017 – March 2020.\
+  Management of international, multi-country market research projects.
+- **Freelance social researcher**, September 2015 – March 2017.\
+  Social and market research for Sociológica Tres, Simple Lógica Investigación and RedCrea.
+
+## Research stays
+
+- **Université Toulouse Jean Jaurès** (France), LISST and CERTOP, February – April 2024.
+- **Universidad de Salamanca** (Spain), GAS, October – December 2023.
+- **Université de Picardie Jules Verne** (France), CRIISEA, May – July 2023.
+- **Université de Lausanne** (Switzerland), ISS and LIVES, April – September 2022.
+
+## Research projects
+
+- **[CAPSINES](https://quit.uab.cat/es/la-acumulacion-y-uso-de-capital-social-en-los-jovenes-con-trayectorias-laborales-de-inestabilidad-tambien-el-efecto-mateo-capsines/)**: Social capital accumulation and use among young people with unstable employment trajectories (CSO2016-77905-P). Spanish Ministry of Economy and Competitiveness. PI: Joan Miquel Verd Pericàs (UAB). Predoctoral researcher.
+- **[INCASI2](https://webs.uab.cat/incasi)**: International Network for Comparative Analysis of Social Inequalities (No 101130456). European Commission, Horizon Europe, Marie Skłodowska-Curie Actions. Visiting researcher at Université Toulouse Jean Jaurès.
+
+## Publications and presentations
+
+See the [Publications](publications.qmd) and [Presentations](presentations.qmd) pages.

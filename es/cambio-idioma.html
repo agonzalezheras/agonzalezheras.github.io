@@ -1,0 +1,12 @@
+<script>
+// El enlace «English» / «Español» del menú lleva a la misma página en el otro idioma.
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll(".navbar a.nav-link").forEach(function (enlace) {
+    var texto = enlace.textContent.trim();
+    var idioma = texto === "English" ? "en" : texto === "Español" ? "es" : null;
+    if (!idioma) return;
+    var otra = document.querySelector('link[rel="alternate"][hreflang="' + idioma + '"]');
+    if (otra) enlace.setAttribute("href", new URL(otra.href).pathname);
+  });
+});
+</script>

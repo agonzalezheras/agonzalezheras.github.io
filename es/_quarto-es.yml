@@ -1,0 +1,30 @@
+# Versión en español (la principal). Se genera con:  quarto render
+project:
+  render:
+    - "*.qmd"
+    - "notas/"
+    - "!en/"
+    - "!materiales/"
+
+lang: es
+
+website:
+  description: "Alejandro González Heras, sociólogo. Investigación sobre estilo de vida y salud visual, sociología de la salud y métodos longitudinales."
+  navbar:
+    left:
+      - text: "Inicio"
+        href: index.qmd
+      - text: "Investigación"
+        href: investigacion.qmd
+      - text: "Publicaciones"
+        href: publicaciones.qmd
+      - text: "CV"
+        href: cv.qmd
+      - text: "Contacto"
+        href: contacto.qmd
+      # Cuando haya alguna nota publicada, quitar la almohadilla de estas dos líneas:
+      # - text: "Notas"
+      #   href: notas/index.qmd
+    right:
+      - text: "English"
+        href: /en/

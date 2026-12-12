@@ -1,0 +1,26 @@
+---
+title: "Alejandro González Heras"
+subtitle: "Sociologist · Lifestyle and visual health"
+pagetitle: "Alejandro González Heras — Sociologist · Lifestyle and visual health"
+description: "Website of Alejandro González Heras, sociologist. Research on lifestyle and visual health, sociology of health, and longitudinal and mixed methods."
+include-in-header: person.html
+about:
+  template: jolla
+  image: photo.jpg
+  image-alt: "Portrait of Alejandro González Heras"
+  links:
+    - text: ORCID
+      href: https://orcid.org/0000-0003-0279-0408
+    - text: Google Scholar
+      href: https://scholar.google.com/citations?user=edV4W9cAAAAJ
+    - text: LinkedIn
+      href: https://www.linkedin.com/in/alejandro-gonzalez-heras-531627129/
+    - text: Email
+      href: cv.qmd
+---
+
+I am a sociologist and a researcher at the International Center for Vision Coaching (CICOVIS) of the International University for Human Development & Leadership (UIDHL). I hold a PhD in Sociology from the Universitat Autònoma de Barcelona (2024).
+
+My current research is on [lifestyle and visual health](research.qmd): I study how changes in the way people live relate to changes in their eyesight, within the sociology of health.
+
+I work with longitudinal and mixed methods. My earlier research dealt with youth labour market trajectories and social capital.

@@ -1,0 +1,34 @@
+---
+title: "Publications"
+description: "Scientific papers and book chapters by Alejandro González Heras (González-Heras, A.) on social capital, employment trajectories and youth."
+---
+
+## Scientific papers
+
+**González-Heras, A.**, Rodríguez-Soler, J., & Verd, J. M. (2026). [The role of social capital in precarious youth employment transitions. Evidence from Spain](https://doi.org/10.1080/13676261.2025.2518952). *Journal of Youth Studies*, 29(6), 790–807.
+
+Verd, J. M., Godino, A., **González-Heras, A.**, & Rodríguez-Soler, J. (2025). [Escaping the trap of temporary employment: precariousness among young people before and after Spain's 2021 labour market reform act](https://doi.org/10.1111/ijsw.12645). *International Journal of Social Welfare*, 34(1), 1–24.
+
+**González-Heras, A.**, Verd, J. M., & Rodríguez-Soler, J. (2024). [La interacción de la fuerza del lazo y el estatus en las redes de apoyo para el acceso al empleo. Propuesta metodológica y análisis empírico](https://doi.org/10.5565/rev/redes.1049). *REDES. Revista Hispana para el Análisis de Redes Sociales*, 36(1), 7–34.
+
+**González Heras, A.** (2023). [Los tipos de capital social bonding, bridging y linking: una revisión de los indicadores cuantitativos utilizados para su operacionalización](https://doi.org/10.5944/empiria.58.2023.37381). *Empiria. Revista de Metodología de Ciencias Sociales*, (58), 75–97.
+
+**González-Heras, A.** (2022). [Las perspectivas del capital social, parte II](https://doi.org/10.4067/S0717-554X2022000300132). *Cinta de Moebio. Revista de Epistemología de Ciencias Sociales*, (75), 132–144.
+
+**González-Heras, A.** (2022). [Las perspectivas del capital social, parte I](https://doi.org/10.4067/S0717-554X2022000200121). *Cinta de Moebio. Revista de Epistemología de Ciencias Sociales*, (74), 121–131.
+
+Verd, J. M., Rodríguez-Soler, J., & **González-Heras, A.** (2021). [El papel de las políticas activas de empleo en las trayectorias laborales inestables de la población joven](https://revistes.uab.cat/anuarioiet/article/view/v7-verd-rodriguez-gonzalez). *Anuario IET de Trabajo y Relaciones Laborales*, 7, 123–152.
+
+## Book chapters
+
+Barrientos-Sánchez, D., & **González-Heras, A.** (2023). [Diversitat en les trajectòries educatives i incertesa en la transició al mercat de treball](https://dretssocials.gencat.cat/web/.content/JOVENTUT_observatori_catala_de_la_joventut/documents/arxiu/enquesta_joventut/EJC22/EJC22_Volum_1_cap4.pdf). In J. M. Verd (Ed.), [*Enquesta a la joventut de Catalunya 2022. Volum 1. Trajectòries i transicions*](https://dretssocials.gencat.cat/ca/ambits_tematics/joventut/observatori_catala_de_la_joventut/publicacions/coleccio_estudis/enquesta-a-la-joventut-de-catalunya-2022/index.html) (pp. 65–136). Generalitat de Catalunya, Agència Catalana de la Joventut.
+
+Barranco, O., **González-Heras, A.**, & Peligro Moreno, C. (2023). [Situacions i trajectòries laborals de la joventut catalana](https://dretssocials.gencat.cat/web/.content/JOVENTUT_observatori_catala_de_la_joventut/documents/arxiu/enquesta_joventut/EJC22/EJC22_Volum_1_cap5.pdf). In J. M. Verd (Ed.), [*Enquesta a la joventut de Catalunya 2022. Volum 1. Trajectòries i transicions*](https://dretssocials.gencat.cat/ca/ambits_tematics/joventut/observatori_catala_de_la_joventut/publicacions/coleccio_estudis/enquesta-a-la-joventut-de-catalunya-2022/index.html) (pp. 137–209). Generalitat de Catalunya, Agència Catalana de la Joventut.
+
+Moreno Colom, S., & **González-Heras, A.** (2023). [Trajectòries d'emancipació: entre el canvi generacional i la continuïtat estructural](https://dretssocials.gencat.cat/web/.content/JOVENTUT_observatori_catala_de_la_joventut/documents/arxiu/enquesta_joventut/EJC22/EJC22_Volum_1_cap6.pdf). In J. M. Verd (Ed.), [*Enquesta a la joventut de Catalunya 2022. Volum 1. Trajectòries i transicions*](https://dretssocials.gencat.cat/ca/ambits_tematics/joventut/observatori_catala_de_la_joventut/publicacions/coleccio_estudis/enquesta-a-la-joventut-de-catalunya-2022/index.html) (pp. 211–264). Generalitat de Catalunya, Agència Catalana de la Joventut.
+
+Verd, J. M., **González-Heras, A.**, & Rodríguez-Soler, J. (2023). [Una mirada global a les trajectòries i transicions de la població jove](https://dretssocials.gencat.cat/web/.content/JOVENTUT_observatori_catala_de_la_joventut/documents/arxiu/enquesta_joventut/EJC22/EJC22_Volum_1_cap8.pdf). In J. M. Verd (Ed.), [*Enquesta a la joventut de Catalunya 2022. Volum 1. Trajectòries i transicions*](https://dretssocials.gencat.cat/ca/ambits_tematics/joventut/observatori_catala_de_la_joventut/publicacions/coleccio_estudis/enquesta-a-la-joventut-de-catalunya-2022/index.html) (pp. 299–341). Generalitat de Catalunya, Agència Catalana de la Joventut.
+
+## Book reviews
+
+**González-Heras, A.** (2023). [Hormigos Ruiz, Jaime (2023). Sociología de la Empresa y de los Recursos Humanos. Tirant lo Blanch](https://doi.org/10.17502/mrcs.v11i2.681). *Methaodos. Revista de Ciencias Sociales*, 11(2), m231102c01.
